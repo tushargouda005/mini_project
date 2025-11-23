@@ -95,3 +95,13 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+# MyApp (React Native CLI)
+
+This is a React Native CLI project.
+
+## 🚀 How to Run the Project
+
+### 1. Clone the repository
+```sh
+git clone https://github.com/your-username/MyApp.git
+cd MyApp
