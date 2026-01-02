@@ -105,3 +105,12 @@ This is a React Native CLI project.
 ```sh
 git clone https://github.com/your-username/MyApp.git
 cd MyApp
+## Firebase Setup
+
+**IMPORTANT:** This project requires Firebase configuration.
+
+1. Copy `firebaseConfig.example.js` to `firebaseConfig.js`
+2. Add your actual Firebase credentials to `firebaseConfig.js`
+3. NEVER commit `firebaseConfig.js` to GitHub
+
+Your instructor will provide the Firebase credentials separately.

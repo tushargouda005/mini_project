@@ -102,7 +102,7 @@ export default function HomeScreen({ navigation }: Props) {
         },
         (error) => {
           console.error('Error fetching transactions:', error);
-          setLoading(false);
+          setLoading(false);// line 105
         }
       );
     };

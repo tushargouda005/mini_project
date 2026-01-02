@@ -93,3 +93,72 @@ android/app/build/
 # iOS
 ios/build/
 
+# Firebase Android
+android/app/google-services.json
+
+# Firebase iOS
+ios/GoogleService-Info.plist
+
+# Firebase environment configs
+firebaseConfig.js
+.env
+.env.* 
+
+# Environment Variables & API Keys
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+
+# Firebase
+firebase.json
+.firebaserc
+firebase-debug.log
+firebase-debug.*.log
+firebaseConfig.js
+google-services.json
+GoogleService-Info.plist
+serviceAccountKey.json
+
+# API Keys & Secrets
+**/config/keys.js
+**/config/firebase.js
+apiKeys.js
+secrets.js
+credentials.json
+
+# Dependencies
+node_modules/
+.npm
+
+# Build
+dist/
+build/
+.expo/
+.bundle/
+firebaseConfig.js
+
+# Environment files
+.env
+.env.local
+
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/
+firebaseConfig.ts
+firebaseConfig.js
+
+# Environment files
+.env
+.env.local
+
+# Dependencies
+node_modules/
+
+# Build
+dist/
+build/

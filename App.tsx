@@ -17,10 +17,8 @@ export default function App() {
   return (
     <NavigationContainer>
       <Stack.Navigator 
-        initialRouteName="Login"  // Change this from "Login" to "Welcome"
-        screenOptions={{ headerShown: false }}
-      >
-        
+        initialRouteName="Login"  
+        screenOptions={{ headerShown: false }}>
         <Stack.Screen name="Login" component={LoginScreen} />
         <Stack.Screen name="Home" component={HomeScreen} />
         <Stack.Screen name="Signup" component={SignupScreen} />
